@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mahjong.sectools.tw/sitemap.xml

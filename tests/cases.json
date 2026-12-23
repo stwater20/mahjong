@@ -1,0 +1,1601 @@
+[
+{
+"id": "Q01",
+"src": "S6 文章例1",
+"hand": "234678m333567p4588s6s",
+"win": "6s",
+"melds": [],
+"flowers": "",
+"ctx": {
+"self": true,
+"round": 0,
+"seat": 1,
+"dealer": false
+},
+"expect": 3,
+"source": 3,
+"detail": "門清1＋自摸1＋不求人1"
+},
+{
+"id": "Q02",
+"src": "S6 文章例2",
+"hand": "456m234678p5699s7s",
+"win": "7s",
+"melds": [
+[
+"chi",
+"1m"
+]
+],
+"flowers": "",
+"ctx": {
+"self": false,
+"round": 0,
+"seat": 1,
+"dealer": false
+},
+"expect": 2,
+"source": 2,
+"detail": "平胡2"
+},
+{
+"id": "Q03",
+"src": "S6 文章例3",
+"hand": "234m456789p2366s4s",
+"win": "4s",
+"melds": [
+[
+"pon",
+"C"
+]
+],
+"flowers": "",
+"ctx": {
+"self": true,
+"round": 0,
+"seat": 0,
+"dealer": true,
+"streak": 1
+},
+"expect": 2,
+"source": 5,
+"detail": "自摸1＋三元牌1"
+},
+{
+"id": "Q04",
+"src": "S6 文章例4",
+"hand": "12345678923pNN4p",
+"win": "4p",
+"melds": [
+[
+"pon",
+"S"
+]
+],
+"flowers": "夏秋",
+"ctx": {
+"self": false,
+"round": 0,
+"seat": 1,
+"dealer": false
+},
+"expect": 6,
+"source": 6,
+"detail": "混一色4＋圈風門風1＋正花1"
+},
+{
+"id": "Q05",
+"src": "S6 文章例5",
+"hand": "555s999m22p77s7s",
+"win": "7s",
+"melds": [
+[
+"pon",
+"3m"
+],
+[
+"pon",
+"8p"
+]
+],
+"flowers": "",
+"ctx": {
+"self": true,
+"round": 0,
+"seat": 1,
+"dealer": false
+},
+"expect": 7,
+"source": 7,
+"detail": "自摸1＋三暗刻2＋碰碰胡4"
+},
+{
+"id": "Q06",
+"src": "S6 文章例5（改放槍）",
+"hand": "555s999m22p77s7s",
+"win": "7s",
+"melds": [
+[
+"pon",
+"3m"
+],
+[
+"pon",
+"8p"
+]
+],
+"flowers": "",
+"ctx": {
+"self": false,
+"round": 0,
+"seat": 1,
+"dealer": false
+},
+"expect": 4,
+"source": 4,
+"detail": "碰碰胡4"
+},
+{
+"id": "Q07",
+"src": "S6 計算器 小三元",
+"hand": "45m123p456sBB6m",
+"win": "6m",
+"melds": [
+[
+"pon",
+"C"
+],
+[
+"pon",
+"F"
+]
+],
+"flowers": "",
+"ctx": {
+"self": false,
+"round": 0,
+"seat": 1,
+"dealer": false
+},
+"expect": 4,
+"source": 6,
+"detail": "小三元4"
+},
+{
+"id": "Q08",
+"src": "S6 計算器 大四喜",
+"hand": "45m66pWWWNNN3m",
+"win": "3m",
+"melds": [
+[
+"pon",
+"E"
+],
+[
+"pon",
+"S"
+]
+],
+"flowers": "",
+"ctx": {
+"self": false,
+"round": 0,
+"seat": 1,
+"dealer": false
+},
+"expect": 16,
+"source": 18,
+"detail": "大四喜16"
+},
+{
+"id": "Q09",
+"src": "S6 計算器 小四喜",
+"hand": "45m123pEEESS3m",
+"win": "3m",
+"melds": [
+[
+"pon",
+"W"
+],
+[
+"pon",
+"N"
+]
+],
+"flowers": "",
+"ctx": {
+"self": false,
+"round": 0,
+"seat": 1,
+"dealer": false
+},
+"expect": 9,
+"source": 9,
+"detail": "小四喜8＋圈風門風1"
+},
+{
+"id": "Q10",
+"src": "S6 計算器 字一色",
+"hand": "EEFFFBBB",
+"win": "B",
+"melds": [
+[
+"pon",
+"W"
+],
+[
+"pon",
+"N"
+],
+[
+"pon",
+"C"
+]
+],
+"flowers": "",
+"ctx": {
+"self": false,
+"round": 0,
+"seat": 1,
+"dealer": false
+},
+"expect": 24,
+"source": 28,
+"detail": "字一色16＋大三元8"
+},
+{
+"id": "Q11",
+"src": "S6 計算器 四暗刻",
+"hand": "4599m777p222555888s6m",
+"win": "6m",
+"melds": [],
+"flowers": "",
+"ctx": {
+"self": false,
+"round": 0,
+"seat": 1,
+"dealer": false
+},
+"expect": 6,
+"source": 6,
+"detail": "門清1＋四暗刻5"
+},
+{
+"id": "Q12",
+"src": "S6 計算器 五暗刻",
+"hand": "222777m555999p3338s8s",
+"win": "8s",
+"melds": [],
+"flowers": "",
+"ctx": {
+"self": false,
+"round": 0,
+"seat": 1,
+"dealer": false
+},
+"expect": 14,
+"source": 14,
+"detail": "門清1＋獨聽1＋五暗刻8＋碰碰胡4"
+},
+{
+"id": "Q13",
+"src": "S6 計算器 全求人",
+"hand": "8s8s",
+"win": "8s",
+"melds": [
+[
+"chi",
+"1m"
+],
+[
+"pon",
+"7m"
+],
+[
+"chi",
+"3p"
+],
+[
+"pon",
+"8p"
+],
+[
+"chi",
+"4s"
+]
+],
+"flowers": "",
+"ctx": {
+"self": false,
+"round": 0,
+"seat": 1,
+"dealer": false
+},
+"expect": 2,
+"source": 2,
+"detail": "全求人2"
+},
+{
+"id": "Q14",
+"src": "S6 計算器 半求人",
+"hand": "8s8s",
+"win": "8s",
+"melds": [
+[
+"chi",
+"1m"
+],
+[
+"pon",
+"7m"
+],
+[
+"chi",
+"3p"
+],
+[
+"pon",
+"8p"
+],
+[
+"chi",
+"4s"
+]
+],
+"flowers": "",
+"ctx": {
+"self": true,
+"round": 0,
+"seat": 1,
+"dealer": false
+},
+"expect": 2,
+"source": 3,
+"detail": "自摸1＋半求人1"
+},
+{
+"id": "Q15",
+"src": "S6 計算器 地胡",
+"hand": "4599m123777p345678s3m",
+"win": "3m",
+"melds": [],
+"flowers": "",
+"ctx": {
+"self": true,
+"round": 0,
+"seat": 1,
+"dealer": false,
+"first": "earth"
+},
+"expect": 16,
+"source": 19,
+"detail": "地胡16"
+},
+{
+"id": "Q16",
+"src": "S17 an-ke",
+"hand": "222345m55578p88899s6p",
+"win": "6p",
+"melds": [],
+"flowers": "",
+"ctx": {
+"self": false,
+"round": 0,
+"seat": 1,
+"dealer": false
+},
+"expect": 3,
+"source": 3,
+"detail": "門清1＋三暗刻2"
+},
+{
+"id": "Q17",
+"src": "S17 an-ke",
+"hand": "222345m555678p8899s8s",
+"win": "8s",
+"melds": [],
+"flowers": "",
+"ctx": {
+"self": false,
+"round": 0,
+"seat": 1,
+"dealer": false
+},
+"expect": 1,
+"source": 1,
+"detail": "門清1"
+},
+{
+"id": "Q18",
+"src": "S17 an-ke",
+"hand": "222m555678p8899sNNN8s",
+"win": "8s",
+"melds": [],
+"flowers": "",
+"ctx": {
+"self": true,
+"round": 0,
+"seat": 1,
+"dealer": false
+},
+"expect": 8,
+"source": 8,
+"detail": "門清1＋自摸1＋不求人1＋四暗刻5"
+},
+{
+"id": "Q19",
+"src": "S17 an-ke",
+"hand": "444m2355567p456sCCC1p",
+"win": "1p",
+"melds": [],
+"flowers": "",
+"ctx": {
+"self": false,
+"round": 0,
+"seat": 1,
+"dealer": false
+},
+"expect": 2,
+"source": 2,
+"detail": "門清1＋三元牌1"
+},
+{
+"id": "Q20",
+"src": "S17 du-ting",
+"hand": "123456m68p234789sWW7p",
+"win": "7p",
+"melds": [],
+"flowers": "",
+"ctx": {
+"self": false,
+"round": 0,
+"seat": 1,
+"dealer": false
+},
+"expect": 2,
+"source": 2,
+"detail": "門清1＋獨聽1"
+},
+{
+"id": "Q21",
+"src": "S17 du-ting",
+"hand": "2345678m345p567sCCC5m",
+"win": "5m",
+"melds": [],
+"flowers": "",
+"ctx": {
+"self": false,
+"round": 0,
+"seat": 1,
+"dealer": false
+},
+"expect": 2,
+"source": 2,
+"detail": "門清1＋三元牌1"
+},
+{
+"id": "Q22",
+"src": "S17 ping-hu",
+"hand": "34678m34555p567789s2m",
+"win": "2m",
+"melds": [],
+"flowers": "",
+"ctx": {
+"self": false,
+"round": 0,
+"seat": 1,
+"dealer": false
+},
+"expect": 3,
+"source": 3,
+"detail": "門清1＋平胡2"
+},
+{
+"id": "Q23",
+"src": "S17 ping-hu",
+"hand": "234678m1255p567789s3p",
+"win": "3p",
+"melds": [],
+"flowers": "",
+"ctx": {
+"self": false,
+"round": 0,
+"seat": 1,
+"dealer": false
+},
+"expect": 2,
+"source": 2,
+"detail": "門清1＋獨聽1"
+},
+{
+"id": "Q24",
+"src": "S17 ping-hu",
+"hand": "234678m34p567789sSS5p",
+"win": "5p",
+"melds": [],
+"flowers": "",
+"ctx": {
+"self": false,
+"round": 0,
+"seat": 1,
+"dealer": false
+},
+"expect": 1,
+"source": 1,
+"detail": "門清1"
+},
+{
+"id": "Q25",
+"src": "S17 quan-qiu-ren",
+"hand": "WW",
+"win": "W",
+"melds": [
+[
+"chi",
+"6m"
+],
+[
+"chi",
+"3p"
+],
+[
+"chi",
+"3s"
+],
+[
+"pon",
+"9s"
+],
+[
+"chi",
+"1m"
+]
+],
+"flowers": "",
+"ctx": {
+"self": false,
+"round": 0,
+"seat": 1,
+"dealer": false
+},
+"expect": 2,
+"source": 3,
+"detail": "全求人2"
+},
+{
+"id": "Q26",
+"src": "S17 hua-pai",
+"hand": "234678m34p567789sSS5p",
+"win": "5p",
+"melds": [],
+"flowers": "春夏蘭",
+"ctx": {
+"self": false,
+"round": 0,
+"seat": 1,
+"dealer": false
+},
+"expect": 3,
+"source": 3,
+"detail": "門清1＋正花2"
+},
+{
+"id": "Q27",
+"src": "S17 hua-pai",
+"hand": "234678m34p567789sSS5p",
+"win": "5p",
+"melds": [],
+"flowers": "春夏秋冬",
+"ctx": {
+"self": false,
+"round": 0,
+"seat": 1,
+"dealer": false
+},
+"expect": 3,
+"source": 4,
+"detail": "門清1＋花槓2"
+},
+{
+"id": "Q28",
+"src": "S17 zhuang-jia",
+"hand": "345678m234p12789sNN3s",
+"win": "3s",
+"melds": [],
+"flowers": "",
+"ctx": {
+"self": false,
+"round": 0,
+"seat": 0,
+"dealer": true,
+"streak": 2
+},
+"expect": 2,
+"source": 7,
+"detail": "門清1＋獨聽1"
+},
+{
+"id": "Q29",
+"src": "S17 zi-yi-se",
+"hand": "EEESSSWWWCCCFFBBF",
+"win": "F",
+"melds": [],
+"flowers": "",
+"ctx": {
+"self": false,
+"round": 0,
+"seat": 1,
+"dealer": false
+},
+"expect": 28,
+"source": 32,
+"detail": "門清1＋四暗刻5＋字一色16＋小三元4＋圈風門風2"
+},
+{
+"id": "Q30",
+"src": "S17 da-si-xi",
+"hand": "99mEEESSSWWWNNN",
+"win": "N",
+"melds": [
+[
+"chi",
+"1m"
+]
+],
+"flowers": "",
+"ctx": {
+"self": false,
+"round": 0,
+"seat": 1,
+"dealer": false
+},
+"expect": 22,
+"source": 22,
+"detail": "三暗刻2＋混一色4＋大四喜16"
+},
+{
+"id": "Q31",
+"src": "S17 xiao-si-xi",
+"hand": "12456mEEESSSWWWNN3m",
+"win": "3m",
+"melds": [],
+"flowers": "",
+"ctx": {
+"self": false,
+"round": 0,
+"seat": 1,
+"dealer": false
+},
+"expect": 18,
+"source": 16,
+"detail": "門清1＋獨聽1＋三暗刻2＋混一色4＋小四喜8＋圈風門風2"
+},
+{
+"id": "Q32",
+"src": "S17 da-san-yuan",
+"hand": "234m567p88sCCCFFFBBB",
+"win": "B",
+"melds": [],
+"flowers": "",
+"ctx": {
+"self": false,
+"round": 0,
+"seat": 1,
+"dealer": false
+},
+"expect": 9,
+"source": 9,
+"detail": "門清1＋大三元8"
+},
+{
+"id": "Q33",
+"src": "S17 xiao-san-yuan",
+"hand": "12456m789pCCCFFFBB3m",
+"win": "3m",
+"melds": [],
+"flowers": "",
+"ctx": {
+"self": false,
+"round": 0,
+"seat": 1,
+"dealer": false
+},
+"expect": 6,
+"source": 6,
+"detail": "門清1＋獨聽1＋小三元4"
+},
+{
+"id": "Q34",
+"src": "S17 feng-ke",
+"hand": "234678m345p5699sEEE4s",
+"win": "4s",
+"melds": [],
+"flowers": "",
+"ctx": {
+"self": false,
+"round": 0,
+"seat": 0,
+"dealer": true
+},
+"expect": 3,
+"source": 4,
+"detail": "門清1＋圈風門風2"
+},
+{
+"id": "Q35",
+"src": "S17 peng-peng-hu",
+"hand": "11m22299sWWW9s",
+"win": "9s",
+"melds": [
+[
+"pon",
+"5m"
+],
+[
+"pon",
+"8p"
+]
+],
+"flowers": "",
+"ctx": {
+"self": false,
+"round": 0,
+"seat": 1,
+"dealer": false
+},
+"expect": 4,
+"source": 4,
+"detail": "碰碰胡4"
+},
+{
+"id": "Q36",
+"src": "S17 tian-hu",
+"hand": "123456m4569p789sEEE9p",
+"win": "9p",
+"melds": [],
+"flowers": "",
+"ctx": {
+"self": true,
+"round": 0,
+"seat": 0,
+"dealer": true,
+"first": "heaven"
+},
+"expect": 26,
+"source": 30,
+"detail": "天胡24＋圈風門風2"
+},
+{
+"id": "Q37",
+"src": "S17 di-hu",
+"hand": "234567m345p2678sCCC2s",
+"win": "2s",
+"melds": [],
+"flowers": "",
+"ctx": {
+"self": true,
+"round": 0,
+"seat": 1,
+"dealer": false,
+"first": "earth"
+},
+"expect": 18,
+"source": 20,
+"detail": "地胡16＋獨聽1＋三元牌1"
+},
+{
+"id": "Q38",
+"src": "S17 ting-pai",
+"hand": "2348m123567p345sBBB8m",
+"win": "8m",
+"melds": [],
+"flowers": "",
+"ctx": {
+"self": false,
+"round": 0,
+"seat": 1,
+"dealer": false,
+"ready": "earth"
+},
+"expect": 6,
+"source": 7,
+"detail": "地聽4＋獨聽1＋三元牌1"
+},
+{
+"id": "Q39",
+"src": "S17 hai-di",
+"hand": "345678m234p45789sNN6s",
+"win": "6s",
+"melds": [],
+"flowers": "",
+"ctx": {
+"self": true,
+"round": 0,
+"seat": 1,
+"dealer": false,
+"last": true
+},
+"expect": 4,
+"source": 4,
+"detail": "門清1＋自摸1＋不求人1＋海底撈月1"
+},
+{
+"id": "Q40",
+"src": "S17 hai-di",
+"hand": "345678m234p45789sNN6s",
+"win": "6s",
+"melds": [],
+"flowers": "",
+"ctx": {
+"self": false,
+"round": 0,
+"seat": 1,
+"dealer": false,
+"last": true
+},
+"expect": 2,
+"source": 2,
+"detail": "門清1＋河底撈魚1"
+},
+{
+"id": "Q41",
+"src": "S17 gang-shang-kai-hua",
+"hand": "234567m23678sNN4s",
+"win": "4s",
+"melds": [
+[
+"ankong",
+"9p"
+]
+],
+"flowers": "",
+"ctx": {
+"self": true,
+"round": 0,
+"seat": 1,
+"dealer": false,
+"kong": true
+},
+"expect": 4,
+"source": 4,
+"detail": "門清1＋自摸1＋不求人1＋槓上開花1"
+},
+{
+"id": "Q42",
+"src": "S17 qiang-gang",
+"hand": "34678m234p567999sEE5m",
+"win": "5m",
+"melds": [],
+"flowers": "",
+"ctx": {
+"self": false,
+"round": 0,
+"seat": 2,
+"dealer": false,
+"rob": true
+},
+"expect": 2,
+"source": 2,
+"detail": "門清1＋搶槓1"
+},
+{
+"id": "Q43",
+"src": "S17 hun-yi-se",
+"hand": "122334567999pWWWNN",
+"win": "N",
+"melds": [],
+"flowers": "",
+"ctx": {
+"self": false,
+"round": 0,
+"seat": 1,
+"dealer": false
+},
+"expect": 6,
+"source": 6,
+"detail": "門清1＋獨聽1＋混一色4"
+},
+{
+"id": "Q44",
+"src": "S17 qing-yi-se",
+"hand": "1223344555677889s9s",
+"win": "9s",
+"melds": [],
+"flowers": "",
+"ctx": {
+"self": false,
+"round": 0,
+"seat": 1,
+"dealer": false
+},
+"expect": 11,
+"source": 11,
+"detail": "門清1＋平胡2＋清一色8"
+},
+{
+"id": "Q45",
+"src": "S7 圖例F",
+"hand": "33368m44p456s7m",
+"win": "7m",
+"melds": [
+[
+"pon",
+"C"
+],
+[
+"chi",
+"7p"
+]
+],
+"flowers": "夏蘭",
+"ctx": {
+"self": false,
+"round": 0,
+"seat": 0,
+"dealer": false
+},
+"expect": 2,
+"source": 2,
+"detail": "獨聽1＋三元牌1"
+},
+{
+"id": "Q46",
+"src": "S7 圖例G",
+"hand": "234s56pNN4p",
+"win": "4p",
+"melds": [
+[
+"pon",
+"2p"
+],
+[
+"chi",
+"7s"
+],
+[
+"pon",
+"4m"
+]
+],
+"flowers": "竹",
+"ctx": {
+"self": false,
+"round": 0,
+"seat": 0,
+"dealer": false
+},
+"expect": 0,
+"source": 0,
+"detail": "無台（屁胡）"
+},
+{
+"id": "Q47",
+"src": "S7 圖例H",
+"hand": "123567m345567p4478s9s",
+"win": "9s",
+"melds": [],
+"flowers": "",
+"ctx": {
+"self": false,
+"round": 0,
+"seat": 0,
+"dealer": false
+},
+"expect": 3,
+"source": 3,
+"detail": "門清1＋平胡2"
+},
+{
+"id": "Q48",
+"src": "S7 圖例J",
+"hand": "23678999sSS1s",
+"win": "1s",
+"melds": [
+[
+"pon",
+"F"
+],
+[
+"chi",
+"5s"
+]
+],
+"flowers": "春夏秋冬梅蘭菊竹",
+"ctx": {
+"self": true,
+"round": 0,
+"seat": 0,
+"dealer": false,
+"kong": true
+},
+"expect": 15,
+"source": 15,
+"detail": "自摸1＋槓上開花1＋混一色4＋三元牌1＋八仙過海8"
+},
+{
+"id": "Q49",
+"src": "S7 圖例M",
+"hand": "44m119p5566sWWWWBBB9p",
+"win": "9p",
+"melds": [],
+"flowers": "",
+"ctx": {
+"self": false,
+"round": 0,
+"seat": 0,
+"dealer": false
+},
+"expect": null,
+"source": 10,
+"detail": ""
+},
+{
+"id": "Q50",
+"src": "S3 台數表 七搶一例2",
+"hand": "88899m34567sWWWBBB2s",
+"win": "2s",
+"melds": [],
+"flowers": "",
+"ctx": {
+"self": true,
+"round": 2,
+"seat": 2,
+"dealer": false,
+"kong": true
+},
+"expect": 9,
+"source": 9,
+"detail": "門清1＋自摸1＋不求人1＋槓上開花1＋三暗刻2＋三元牌1＋圈風門風2"
+},
+{
+"id": "Q51",
+"src": "S15 例3",
+"hand": "EEESSSWWWNNNCCCFF",
+"win": "F",
+"melds": [],
+"flowers": "",
+"ctx": {
+"self": true,
+"round": 0,
+"seat": 0,
+"dealer": false
+},
+"expect": 45,
+"source": 51,
+"detail": "門清1＋自摸1＋不求人1＋獨聽1＋五暗刻8＋字一色16＋三元牌1＋大四喜16"
+},
+{
+"id": "D01",
+"src": "",
+"hand": "34445m55p222555789s4m",
+"win": "4m",
+"melds": [],
+"flowers": "",
+"ctx": {
+"self": false,
+"round": 0,
+"seat": 1,
+"dealer": false
+},
+"expect": 3,
+"source": null,
+"detail": "門清1＋三暗刻2"
+},
+{
+"id": "D02",
+"src": "",
+"hand": "34445m55p222555789s5p",
+"win": "5p",
+"melds": [],
+"flowers": "",
+"ctx": {
+"self": false,
+"round": 0,
+"seat": 1,
+"dealer": false
+},
+"expect": 1,
+"source": null,
+"detail": "門清1"
+},
+{
+"id": "D03",
+"src": "",
+"hand": "222555m77788p99sEEE8p",
+"win": "8p",
+"melds": [],
+"flowers": "",
+"ctx": {
+"self": false,
+"round": 0,
+"seat": 1,
+"dealer": false
+},
+"expect": 11,
+"source": null,
+"detail": "門清1＋四暗刻5＋碰碰胡4＋圈風門風1"
+},
+{
+"id": "D04",
+"src": "",
+"hand": "222555m77788p99sEEE8p",
+"win": "8p",
+"melds": [],
+"flowers": "",
+"ctx": {
+"self": true,
+"round": 0,
+"seat": 1,
+"dealer": false
+},
+"expect": 16,
+"source": null,
+"detail": "門清1＋自摸1＋不求人1＋五暗刻8＋碰碰胡4＋圈風門風1"
+},
+{
+"id": "D05",
+"src": "",
+"hand": "222555m777p888s9sEEE9s",
+"win": "9s",
+"melds": [],
+"flowers": "",
+"ctx": {
+"self": false,
+"round": 1,
+"seat": 1,
+"dealer": false
+},
+"expect": 13,
+"source": null,
+"detail": "門清1＋五暗刻8＋碰碰胡4"
+},
+{
+"id": "D06",
+"src": "",
+"hand": "123456m123789p1112s2s",
+"win": "2s",
+"melds": [],
+"flowers": "",
+"ctx": {
+"self": false,
+"round": 0,
+"seat": 1,
+"dealer": false
+},
+"expect": 1,
+"source": null,
+"detail": "門清1"
+},
+{
+"id": "D07",
+"src": "",
+"hand": "123456m123789p2333s2s",
+"win": "2s",
+"melds": [],
+"flowers": "",
+"ctx": {
+"self": false,
+"round": 0,
+"seat": 1,
+"dealer": false
+},
+"expect": 1,
+"source": null,
+"detail": "門清1"
+},
+{
+"id": "D08",
+"src": "",
+"hand": "123456m123789p2333s4s",
+"win": "4s",
+"melds": [],
+"flowers": "",
+"ctx": {
+"self": false,
+"round": 0,
+"seat": 1,
+"dealer": false
+},
+"expect": 3,
+"source": null,
+"detail": "門清1＋平胡2"
+},
+{
+"id": "D09",
+"src": "",
+"hand": "123456m12345789p99s3p",
+"win": "3p",
+"melds": [],
+"flowers": "",
+"ctx": {
+"self": false,
+"round": 0,
+"seat": 1,
+"dealer": false
+},
+"expect": 3,
+"source": null,
+"detail": "門清1＋平胡2"
+},
+{
+"id": "D10",
+"src": "",
+"hand": "123456m123789p3455s5s",
+"win": "5s",
+"melds": [],
+"flowers": "",
+"ctx": {
+"self": false,
+"round": 0,
+"seat": 1,
+"dealer": false
+},
+"expect": 3,
+"source": null,
+"detail": "門清1＋平胡2"
+},
+{
+"id": "D11",
+"src": "",
+"hand": "123456m123789p2345s5s",
+"win": "5s",
+"melds": [],
+"flowers": "",
+"ctx": {
+"self": false,
+"round": 0,
+"seat": 1,
+"dealer": false
+},
+"expect": 1,
+"source": null,
+"detail": "門清1"
+},
+{
+"id": "D12",
+"src": "",
+"hand": "34678m34555p567789s2m",
+"win": "2m",
+"melds": [],
+"flowers": "",
+"ctx": {
+"self": true,
+"round": 0,
+"seat": 1,
+"dealer": false
+},
+"expect": 3,
+"source": null,
+"detail": "門清1＋自摸1＋不求人1"
+},
+{
+"id": "D13",
+"src": "",
+"hand": "34678m34555p567789s2m",
+"win": "2m",
+"melds": [],
+"flowers": "冬",
+"ctx": {
+"self": false,
+"round": 0,
+"seat": 1,
+"dealer": false
+},
+"expect": 1,
+"source": null,
+"detail": "門清1"
+},
+{
+"id": "D14",
+"src": "",
+"hand": "WW",
+"win": "W",
+"melds": [
+[
+"chi",
+"6m"
+],
+[
+"chi",
+"3p"
+],
+[
+"chi",
+"3s"
+],
+[
+"ankong",
+"9s"
+],
+[
+"chi",
+"1m"
+]
+],
+"flowers": "",
+"ctx": {
+"self": false,
+"round": 0,
+"seat": 1,
+"dealer": false
+},
+"expect": 1,
+"source": null,
+"detail": "獨聽1"
+},
+{
+"id": "D15",
+"src": "",
+"hand": "111pCCFFF",
+"win": "F",
+"melds": [
+[
+"pon",
+"2p"
+],
+[
+"pon",
+"B"
+],
+[
+"pon",
+"9p"
+]
+],
+"flowers": "",
+"ctx": {
+"self": false,
+"round": 0,
+"seat": 1,
+"dealer": false
+},
+"expect": 12,
+"source": null,
+"detail": "碰碰胡4＋混一色4＋小三元4"
+},
+{
+"id": "D16",
+"src": "",
+"hand": "23567mEEESSSWWWNN4m",
+"win": "4m",
+"melds": [],
+"flowers": "",
+"ctx": {
+"self": false,
+"round": 0,
+"seat": 1,
+"dealer": false
+},
+"expect": 17,
+"source": null,
+"detail": "門清1＋三暗刻2＋混一色4＋小四喜8＋圈風門風2"
+},
+{
+"id": "D17",
+"src": "",
+"hand": "2355mNNN4m",
+"win": "4m",
+"melds": [
+[
+"pon",
+"E"
+],
+[
+"pon",
+"S"
+],
+[
+"pon",
+"W"
+]
+],
+"flowers": "",
+"ctx": {
+"self": false,
+"round": 0,
+"seat": 1,
+"dealer": false
+},
+"expect": 20,
+"source": null,
+"detail": "混一色4＋大四喜16"
+},
+{
+"id": "D18",
+"src": "",
+"hand": "CCCBBFFF",
+"win": "F",
+"melds": [
+[
+"pon",
+"E"
+],
+[
+"pon",
+"S"
+],
+[
+"pon",
+"W"
+]
+],
+"flowers": "",
+"ctx": {
+"self": false,
+"round": 0,
+"seat": 3,
+"dealer": false
+},
+"expect": 21,
+"source": null,
+"detail": "字一色16＋小三元4＋圈風門風1"
+},
+{
+"id": "D19",
+"src": "",
+"hand": "222p1199pBBB9p",
+"win": "9p",
+"melds": [
+[
+"pon",
+"C"
+],
+[
+"pon",
+"F"
+]
+],
+"flowers": "",
+"ctx": {
+"self": false,
+"round": 0,
+"seat": 1,
+"dealer": false
+},
+"expect": 16,
+"source": null,
+"detail": "碰碰胡4＋混一色4＋大三元8"
+},
+{
+"id": "D20",
+"src": "",
+"hand": "111222333m456p78s99s6s",
+"win": "6s",
+"melds": [],
+"flowers": "",
+"ctx": {
+"self": false,
+"round": 0,
+"seat": 1,
+"dealer": false
+},
+"expect": 3,
+"source": null,
+"detail": "門清1＋平胡2"
+},
+{
+"id": "D21",
+"src": "",
+"hand": "234678m34p567789sSS5p",
+"win": "5p",
+"melds": [],
+"flowers": "",
+"ctx": {
+"self": true,
+"round": 0,
+"seat": 1,
+"dealer": false,
+"ready": "heaven"
+},
+"expect": 10,
+"source": null,
+"detail": "自摸1＋不求人1＋天聽8"
+},
+{
+"id": "D22",
+"src": "",
+"hand": "234678m34p567789sSS5p",
+"win": "5p",
+"melds": [],
+"flowers": "梅蘭菊竹夏",
+"ctx": {
+"self": false,
+"round": 0,
+"seat": 1,
+"dealer": false
+},
+"expect": 4,
+"source": null,
+"detail": "門清1＋正花1＋花槓2"
+},
+{
+"id": "D23",
+"src": "",
+"hand": "234678m34p567789sSS5p",
+"win": "5p",
+"melds": [],
+"flowers": "菊",
+"ctx": {
+"self": false,
+"round": 0,
+"seat": 2,
+"dealer": false
+},
+"expect": 2,
+"source": null,
+"detail": "門清1＋正花1"
+},
+{
+"id": "D24",
+"src": "",
+"hand": "345678m45789sNN6s",
+"win": "6s",
+"melds": [
+[
+"ankong",
+"2p"
+]
+],
+"flowers": "",
+"ctx": {
+"self": true,
+"round": 0,
+"seat": 1,
+"dealer": false,
+"last": true,
+"kong": true
+},
+"expect": 5,
+"source": null,
+"detail": "門清1＋自摸1＋不求人1＋槓上開花1＋海底撈月1"
+},
+{
+"id": "D25",
+"src": "",
+"hand": "11m22299sWWW9s",
+"win": "9s",
+"melds": [
+[
+"pon",
+"5m"
+],
+[
+"pon",
+"8p"
+]
+],
+"flowers": "",
+"ctx": {
+"self": true,
+"round": 0,
+"seat": 0,
+"dealer": true,
+"streak": 2
+},
+"expect": 7,
+"source": null,
+"detail": "自摸1＋三暗刻2＋碰碰胡4"
+},
+{
+"id": "D26",
+"src": "",
+"hand": "111333555m7799m9m",
+"win": "9m",
+"melds": [
+[
+"pon",
+"2m"
+]
+],
+"flowers": "",
+"ctx": {
+"self": true,
+"round": 0,
+"seat": 1,
+"dealer": false
+},
+"expect": 18,
+"source": null,
+"detail": "自摸1＋四暗刻5＋碰碰胡4＋清一色8"
+}
+]

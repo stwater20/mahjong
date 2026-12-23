@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-Hant-TW"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- seo -->
+<title>台灣麻將算台｜點牌自動算台數、查聽牌、四家記帳</title>
+<meta name="description" content="點選手牌，自動拆牌並列出每一台怎麼來。沒胡之前也能看聽哪幾張、各值幾台。台數和爭議規則可照自家打法調整，四家輸贏一起記。">
+<link rel="canonical" href="https://mahjong.sectools.tw/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:site_name" content="台灣麻將算台">
+<meta property="og:title" content="台灣麻將算台｜點牌自動算台數、查聽牌、四家記帳">
+<meta property="og:description" content="點選手牌，自動拆牌並列出每一台怎麼來。沒胡之前也能看聽哪幾張、各值幾台。台數和爭議規則可照自家打法調整，四家輸贏一起記。">
+<meta property="og:url" content="https://mahjong.sectools.tw/">
+<meta property="og:image" content="https://mahjong.sectools.tw/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="台灣麻將算台操作畫面">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="台灣麻將算台｜點牌自動算台數、查聽牌、四家記帳">
+<meta name="twitter:description" content="點選手牌，自動拆牌並列出每一台怎麼來。沒胡之前也能看聽哪幾張、各值幾台。台數和爭議規則可照自家打法調整，四家輸贏一起記。">
+<meta name="twitter:image" content="https://mahjong.sectools.tw/og-image.png">
+<meta name="twitter:image:alt" content="台灣麻將算台操作畫面">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","@id":"https://mahjong.sectools.tw/#app","name":"台灣麻將算台","url":"https://mahjong.sectools.tw/","description":"點選手牌，自動拆牌並列出每一台怎麼來。沒胡之前也能看聽哪幾張、各值幾台。台數和爭議規則可照自家打法調整，四家輸贏一起記。","inLanguage":"zh-Hant-TW","applicationCategory":"GameApplication","operatingSystem":"Web","featureList":["十六張麻將自動算台","聽牌查詢與台數","自訂台數規則","四家記帳與散場結算","算台練習"],"image":"https://mahjong.sectools.tw/og-image.png","isAccessibleForFree":true,"offers":{"@type":"Offer","price":0,"priceCurrency":"TWD"},"subjectOf":{"@type":"WebPage","@id":"https://mahjong.sectools.tw/guide.html#page","url":"https://mahjong.sectools.tw/guide.html"}}</script>
+<!-- /seo -->
+<link rel="icon" href="favicon.svg"><link rel="stylesheet" href="app.css?v=147dd6b2ae">
+<script src="viewport.js?v=70d6f8bbe1" defer></script><script src="tiles.js?v=0c51eea79a" defer></script><script src="shape.js?v=b843f691bc" defer></script><script src="engine.js?v=d7aaaa9441" defer></script><script src="app.js?v=4a25e6458e" defer></script>
+</head><body>
+<header class="wrap"><h1><a class="brand" href="./"><img src="favicon.svg" width="38" height="38" alt="">台灣麻將算台</a></h1>
+<div id="views" role="tablist" aria-label="功能"><button role="tab" id="tab-count" aria-controls="view-count" data-view="count">算台</button><button role="tab" id="tab-quiz" aria-controls="view-quiz" data-view="quiz">練習</button><button role="tab" id="tab-book" aria-controls="view-book" data-view="book">記帳</button></div>
+<nav><a href="guide.html">台數說明</a><button id="openRules">我家規則</button></nav></header>
+<main class="wrap">
+<section id="view-count" role="tabpanel" aria-labelledby="tab-count">
+ <div class="desk">
+  <div class="left">
+   <div class="table" aria-label="牌桌">
+    <div class="tablehead"><h2 id="handTitle">這手牌</h2><p id="progress" aria-live="polite"></p>
+     <div class="acts"><button id="undo" aria-label="復原上一步">復原</button><button id="clear">清空</button><button id="example">換一手範例</button></div></div>
+    <div id="hand"></div>
+    <div id="waits" aria-live="polite"></div>
+   </div>
+   <div class="picker">
+    <div id="modes" role="radiogroup" aria-label="加牌方式"></div>
+    <p id="modeHint"></p>
+    <div id="palette"></div>
+   </div>
+   <section class="facts" aria-labelledby="factTitle"><h2 id="factTitle">怎麼胡的</h2><div id="facts"></div></section>
+  </div>
+  <div class="right">
+   <section class="slip" aria-labelledby="slipTitle"><div class="sliphead"><h2 id="slipTitle">算台單</h2><button id="share">分享這手牌</button></div>
+    <div id="result" aria-live="polite"></div></section>
+  </div>
+ </div>
+</section>
+<section id="view-quiz" role="tabpanel" aria-labelledby="tab-quiz" hidden><div id="quiz"></div></section>
+<section id="view-book" role="tabpanel" aria-labelledby="tab-book" hidden><div id="book"></div></section>
+</main>
+<button id="dock"></button>
+<footer class="wrap"><span>資料只存在這個瀏覽器</span><a href="https://sectools.tw/tools/" target="_blank" rel="noopener">SecTools.tw ↗</a></footer>
+<div class="st-support"><a class="st-coffee" href="https://sectools.tw/support" target="_blank" rel="noopener noreferrer"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h14v6a6 6 0 0 1-6 6H9a6 6 0 0 1-6-6ZM17 10h2a3 3 0 0 1 0 6h-2M6 5V3m4 2V2m4 3V3"/></svg><span>小額贊助</span></a></div>
+<dialog id="dlg" aria-labelledby="dlgTitle"><div class="dlghead"><h2 id="dlgTitle"></h2><button id="dlgClose" aria-label="關閉">×</button></div><div id="dlgBody"></div></dialog>
+<div id="toast" role="status" hidden></div>
+</body></html>
